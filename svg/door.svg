@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect class="outline" x="0" y="0" width="100" height="100" />
+  <rect class="detail-line" x="12" y="8" width="76" height="38" />
+  <rect class="detail-line" x="12" y="54" width="76" height="38" />
+  <ellipse class="detail-line" cx="82" cy="51" rx="4" ry="2" />
+</svg>

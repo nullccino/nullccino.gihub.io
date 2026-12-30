@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "daily",
+      "name": "日用品・設備",
+      "sortOrder": 0
+    },
+    {
+      "id": "furniture",
+      "name": "家具",
+      "sortOrder": 1
+    },
+    {
+      "id": "instrument",
+      "name": "楽器",
+      "sortOrder": 2
+    },
+    {
+      "id": "pet",
+      "name": "ペット",
+      "sortOrder": 3
+    },
+    {
+      "id": "accessory",
+      "name": "小物",
+      "sortOrder": 4
+    }
+  ],
+  "presets": [
+    {
+      "id": "vending_machine",
+      "categoryId": "daily",
+      "name": "自動販売機",
+      "widthCm": 100.0,
+      "heightCm": 183.0,
+      "allowVerticalMove": false,
+      "svgFile": "vending_machine.svg",
+      "revision": 1
+    },
+    {
+      "id": "door",
+      "categoryId": "daily",
+      "name": "ドア",
+      "widthCm": 80.0,
+      "heightCm": 200.0,
+      "allowVerticalMove": false,
+      "svgFile": "door.svg",
+      "revision": 1
+    },
+    {
+      "id": "dining_chair",
+      "categoryId": "furniture",
+      "name": "ダイニングチェア",
+      "widthCm": 45.0,
+      "heightCm": 82.0,
+      "allowVerticalMove": false,
+      "svgFile": "dining_chair.svg",
+      "revision": 1
+    },
+    {
+      "id": "desk",
+      "categoryId": "furniture",
+      "name": "デスク",
+      "widthCm": 120.0,
+      "heightCm": 72.0,
+      "allowVerticalMove": false,
+      "svgFile": "desk.svg",
+      "revision": 1
+    },
+    {
+      "id": "single_bed",
+      "categoryId": "furniture",
+      "name": "シングルベッド",
+      "widthCm": 195.0,
+      "heightCm": 55.0,
+      "allowVerticalMove": false,
+      "svgFile": "single_bed.svg",
+      "revision": 1
+    },
+    {
+      "id": "acoustic_guitar",
+      "categoryId": "instrument",
+      "name": "アコースティックギター",
+      "widthCm": 40.0,
+      "heightCm": 102.0,
+      "allowVerticalMove": false,
+      "svgFile": "acoustic_guitar.svg",
+      "revision": 1
+    },
+    {
+      "id": "upright_piano",
+      "categoryId": "instrument",
+      "name": "アップライトピアノ",
+      "widthCm": 150.0,
+      "heightCm": 125.0,
+      "allowVerticalMove": false,
+      "svgFile": "upright_piano.svg",
+      "revision": 1
+    },
+    {
+      "id": "shiba_inu",
+      "categoryId": "pet",
+      "name": "柴犬",
+      "widthCm": 65.0,
+      "heightCm": 40.0,
+      "allowVerticalMove": false,
+      "svgFile": "shiba_inu.svg",
+      "revision": 1
+    },
+    {
+      "id": "cat",
+      "categoryId": "pet",
+      "name": "猫",
+      "widthCm": 45.0,
+      "heightCm": 25.0,
+      "allowVerticalMove": false,
+      "svgFile": "cat.svg",
+      "revision": 1
+    },
+    {
+      "id": "long_sword",
+      "categoryId": "accessory",
+      "name": "ロングソード",
+      "widthCm": 22.0,
+      "heightCm": 115.0,
+      "allowVerticalMove": true,
+      "svgFile": "long_sword.svg",
+      "revision": 1
+    },
+    {
+      "id": "katana",
+      "categoryId": "accessory",
+      "name": "日本刀",
+      "widthCm": 12.0,
+      "heightCm": 100.0,
+      "allowVerticalMove": true,
+      "svgFile": "katana.svg",
+      "revision": 1
+    },
+    {
+      "id": "assault_rifle",
+      "categoryId": "accessory",
+      "name": "自動小銃",
+      "widthCm": 85.0,
+      "heightCm": 28.0,
+      "allowVerticalMove": true,
+      "svgFile": "assault_rifle.svg",
+      "revision": 1
+    },
+    {
+      "id": "spear",
+      "categoryId": "accessory",
+      "name": "槍",
+      "widthCm": 15.0,
+      "heightCm": 210.0,
+      "allowVerticalMove": true,
+      "svgFile": "spear.svg",
+      "revision": 1
+    },
+    {
+      "id": "mystery_stick",
+      "categoryId": "accessory",
+      "name": "謎の棒",
+      "widthCm": 3.0,
+      "heightCm": 13.0,
+      "allowVerticalMove": true,
+      "svgFile": "mystery_stick.svg",
+      "revision": 1
+    }
+  ]
+}
